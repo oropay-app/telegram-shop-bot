@@ -6,14 +6,18 @@ jobs:
   tests:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python: ["3.10", "3.13"]
+        include:
+          - {python: "3.10", aiogram: "aiogram==3.20"}  # the oldest version we allow
+          - {python: "3.10", aiogram: "aiogram"}
+          - {python: "3.13", aiogram: "aiogram"}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
-      - run: pip install -r requirements.txt pytest ruff
+      - run: pip install -r requirements.txt "${{ matrix.aiogram }}" pytest ruff
       - run: ruff check .
       - run: python -m pytest -q
   docker:

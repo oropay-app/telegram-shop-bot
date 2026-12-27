@@ -7,7 +7,7 @@ import time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 
-from aiogram.types import BotFullInfo
+from aiogram.methods import GetMe
 from aiohttp import web
 
 KEY = "cxc_test"
@@ -59,7 +59,8 @@ class Telegram:
         return True
 
     async def on_getme(self, data):
-        flags = {name: False for name, f in BotFullInfo.model_fields.items() if f.is_required()}  # differ between versions
+        fields = GetMe.__returning__.model_fields  # the class and its required fields differ between aiogram versions
+        flags = {name: False for name, f in fields.items() if f.is_required()}
         return {**flags, "id": 1, "is_bot": True, "first_name": "Test Shop", "username": "test_shop_bot"}
 
     async def on_getupdates(self, data):
