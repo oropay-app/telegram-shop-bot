@@ -1,0 +1,12 @@
+services:
+  shop:
+    build: .
+    env_file: .env
+    volumes:
+      - shop-data:/data
+    restart: unless-stopped
+    # Needed only with PUBLIC_URL:
+    # ports: ["8080:8080"]
+
+volumes:
+  shop-data:
