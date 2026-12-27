@@ -46,7 +46,7 @@ class Telegram:
     async def handle(self, request):
         method = request.match_info["method"]
         data = {k: v for k, v in (await request.post()).items()}
-        for k in ("reply_markup", "link_preview_options", "allowed_updates", "commands"):
+        for k in ("reply_markup", "link_preview_options", "allowed_updates", "commands", "media"):
             if k in data:
                 data[k] = json.loads(data[k])
         try:
@@ -126,6 +126,15 @@ class Telegram:
         if message["text"] == data["text"] and message["reply_markup"] == data.get("reply_markup"):
             raise web.HTTPBadRequest(text="Bad Request: message is not modified")
         message.update(text=data["text"], reply_markup=data.get("reply_markup"))
+        return {k: v for k, v in message.items() if v is not None}
+
+    async def on_editmessagemedia(self, data):
+        media = data["media"]
+        assert media["type"] == "photo" and media["parse_mode"] == "HTML"
+        self.check({**data, "caption": media["caption"]}, 1024)
+        message = self.chats[int(data["chat_id"])][int(data["message_id"])]
+        photo = {"file_id": media["media"], "file_unique_id": "u", "width": 1, "height": 1}
+        message.update(caption=media["caption"], photo=[photo], reply_markup=data.get("reply_markup"))
         return {k: v for k, v in message.items() if v is not None}
 
     async def on_deletemessage(self, data):

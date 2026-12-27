@@ -144,7 +144,8 @@
   "ask_refund": "Restituire {price} all’acquirente e chiudere l’ordine n. {id}?",
   "btn_yes_refund": "↩️ Sì, rimborsa",
   "btn_refunded": "Ho già restituito i soldi io",
-  "refund_failed": "OroPay non ha eseguito il rimborso:\n{error}\n\nSe i rimborsi sono disattivati, attivali in OroPay: Shop → il tuo negozio → Pagamenti.",
+  "refund_failed": "OroPay non ha eseguito il rimborso:\n{error}",
+  "refund_off": "I rimborsi sono disattivati per questo negozio. Attivali in OroPay: Shop → il tuo negozio → Pagamenti (ti verrà chiesto il PIN), poi premi di nuovo il pulsante.",
   "refunded": "↩️ L’ordine n. {id} è chiuso e i soldi sono stati restituiti.\n{title}",
   "refund_outside": "L’acquirente ha pagato da un wallet esterno, quindi OroPay non può restituire i soldi da solo. Chiedigli un indirizzo, invia i soldi e poi premi il pulsante qui sotto."
 }

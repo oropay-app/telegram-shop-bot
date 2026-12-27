@@ -144,7 +144,8 @@
   "ask_refund": "¿Devolver {price} al comprador y cerrar el pedido n.º {id}?",
   "btn_yes_refund": "↩️ Sí, devolver",
   "btn_refunded": "Ya devolví el dinero yo mismo",
-  "refund_failed": "OroPay no hizo el reembolso:\n{error}\n\nSi los reembolsos están desactivados, actívalos en OroPay: Tienda → tu tienda → Pagos.",
+  "refund_failed": "OroPay no hizo el reembolso:\n{error}",
+  "refund_off": "Los reembolsos están desactivados en esta tienda. Actívalos en OroPay: Tienda → tu tienda → Pagos (te pedirá el PIN) y vuelve a pulsar el botón.",
   "refunded": "↩️ El pedido n.º {id} está cerrado y el dinero, devuelto.\n{title}",
   "refund_outside": "El comprador pagó desde un monedero externo, así que OroPay no puede devolver el dinero por sí mismo. Pídele una dirección, envía el dinero y pulsa el botón de abajo."
 }

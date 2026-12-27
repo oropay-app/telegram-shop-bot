@@ -247,6 +247,8 @@ class Shop:
                 log.warning("order %s: no refund: %r", order["id"], e)
                 if e.code == "INVOICE_NOT_PAID":  # nobody inside OroPay to return the money to
                     return t(lang, "refund_outside")
+                if e.code == "REFUNDS_DISABLED":
+                    return t(lang, "refund_off")
                 return t(lang, "refund_failed", error=self._explain(e))
         if self.store.mark_refunded(order["id"]):
             try:

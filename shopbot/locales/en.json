@@ -144,7 +144,8 @@
   "ask_refund": "Return {price} to the buyer and close order #{id}?",
   "btn_yes_refund": "↩️ Yes, refund",
   "btn_refunded": "I have already returned the money myself",
-  "refund_failed": "OroPay did not make the refund:\n{error}\n\nIf refunds are turned off, turn them on in OroPay: Shop → your shop → Payouts.",
+  "refund_failed": "OroPay did not make the refund:\n{error}",
+  "refund_off": "Refunds are turned off for this shop. Turn them on in OroPay: Shop → your shop → Payouts (it asks for your PIN), then press the button again.",
   "refunded": "↩️ Order #{id} is closed, the money has been returned.\n{title}",
   "refund_outside": "The buyer paid from an outside wallet, so OroPay cannot return the money by itself. Ask the buyer for an address, send the money and then press the button below."
 }

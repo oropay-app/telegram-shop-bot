@@ -144,7 +144,8 @@
   "ask_refund": "Rembourser {price} à l’acheteur et clore la commande nº {id} ?",
   "btn_yes_refund": "↩️ Oui, rembourser",
   "btn_refunded": "J’ai déjà rendu l’argent moi-même",
-  "refund_failed": "OroPay n’a pas effectué le remboursement :\n{error}\n\nSi les remboursements sont désactivés, activez-les dans OroPay : Boutique → votre boutique → Paiements.",
+  "refund_failed": "OroPay n’a pas effectué le remboursement :\n{error}",
+  "refund_off": "Les remboursements sont désactivés pour cette boutique. Activez-les dans OroPay : Boutique → votre boutique → Paiements (votre code PIN sera demandé), puis appuyez de nouveau sur le bouton.",
   "refunded": "↩️ La commande nº {id} est close et l’argent a été remboursé.\n{title}",
   "refund_outside": "L’acheteur a payé depuis un portefeuille externe, OroPay ne peut donc pas rendre l’argent tout seul. Demandez-lui une adresse, envoyez l’argent, puis appuyez sur le bouton ci-dessous."
 }

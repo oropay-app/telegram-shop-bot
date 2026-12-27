@@ -144,7 +144,8 @@
   "ask_refund": "将 {price} 退还给买家并关闭订单 #{id}？",
   "btn_yes_refund": "↩️ 是，退款",
   "btn_refunded": "我已自行退款",
-  "refund_failed": "OroPay 未能退款：\n{error}\n\n如果退款功能已关闭，请在 OroPay 中开启：商店 → 您的商店 → 付款。",
+  "refund_failed": "OroPay 未能退款：\n{error}",
+  "refund_off": "此商店的退款功能已关闭。请在 OroPay 中开启：商店 → 您的商店 → 付款（需要输入 PIN），然后再次点击按钮。",
   "refunded": "↩️ 订单 #{id} 已关闭，款项已退还。\n{title}",
   "refund_outside": "买家是用外部钱包付款的，因此 OroPay 无法自动退款。请向买家索取地址，转账后点击下方按钮。"
 }

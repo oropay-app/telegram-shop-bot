@@ -66,7 +66,7 @@ Saiba mais: [Telegram Stars ou cripto para um bot?](https://oropay.app/guides/pt
 
 **E se o Telegram retirar as Stars?** Se isso acontecer dentro dos 21 dias, você não recebe por esse pedido. Por isso, compras digitais de contas do Telegram recém-criadas esperam a sua aprovação. Desative com `HOLD_RISKY_STARS=0`.
 
-**Como funcionam os reembolsos?** Primeiro ative-os na OroPay: Loja → sua loja → Saques. Depois toque em **↩️ Devolver o dinheiro** no pedido. As Stars voltam como Stars e a cripto vai para o saldo do comprador na OroPay. Se ele pagou de uma carteira externa, envie o dinheiro você mesmo e marque o pedido como reembolsado.
+**Como funcionam os reembolsos?** Primeiro ative-os na OroPay: Loja → sua loja → Saques (o PIN será pedido). Depois toque em **↩️ Devolver o dinheiro** no pedido. As Stars voltam como Stars e a cripto vai para o saldo do comprador na OroPay. Se ele pagou de uma carteira externa, envie o dinheiro você mesmo e marque o pedido como reembolsado.
 
 **Onde ficam meus dados?** Em `shop.db`, ao lado do bot. O arquivo tem nomes e endereços de compradores: não o compartilhe e faça backup.
 

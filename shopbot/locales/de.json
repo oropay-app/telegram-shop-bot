@@ -144,7 +144,8 @@
   "ask_refund": "Dem Käufer {price} erstatten und Bestellung Nr. {id} schließen?",
   "btn_yes_refund": "↩️ Ja, erstatten",
   "btn_refunded": "Ich habe das Geld schon selbst zurückgegeben",
-  "refund_failed": "OroPay hat die Erstattung nicht ausgeführt:\n{error}\n\nFalls Erstattungen ausgeschaltet sind, schalte sie in OroPay ein: Shop → dein Shop → Auszahlungen.",
+  "refund_failed": "OroPay hat die Erstattung nicht ausgeführt:\n{error}",
+  "refund_off": "Erstattungen sind für diesen Shop ausgeschaltet. Schalte sie in OroPay ein: Shop → dein Shop → Auszahlungen (du brauchst deine PIN) und tippe dann noch einmal auf den Button.",
   "refunded": "↩️ Bestellung Nr. {id} ist geschlossen, das Geld wurde erstattet.\n{title}",
   "refund_outside": "Der Käufer hat von einer externen Wallet bezahlt, deshalb kann OroPay das Geld nicht selbst zurückschicken. Frag ihn nach einer Adresse, schick das Geld und tippe dann auf den Button unten."
 }

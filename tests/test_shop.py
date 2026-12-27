@@ -324,9 +324,10 @@ async def test_new_accounts_are_held_and_can_be_refunded(tmp_path):
         await w.press_data(SELLER, "done:1")
         await w.press(SELLER, "No message")
         assert "<code>K1</code>" in str(w.tg.chats[ANNA]) and w.order(1)["status"] == "done"
-        for w.pay.fail_refund, words in (("REFUNDS_DISABLED", "turn them on"), ("INVOICE_NOT_PAID", "outside wallet")):
+        for w.pay.fail_refund, words in (("REFUNDS_DISABLED", "Turn them on"), ("INVOICE_NOT_PAID", "outside wallet")):
             await w.press_data(SELLER, "refund!:2:0")
             assert words in w.text(SELLER) and w.order(2)["status"] == "review"
+            assert "HTTP" not in w.text(SELLER)
         w.pay.fail_refund = None
         await w.press_data(SELLER, "refund!:2:0")
         assert w.pay.refunds == [("refund", "PR2", {})] and w.order(2)["status"] == "refunded"
@@ -423,6 +424,9 @@ async def test_seller_edits_products_and_texts(tmp_path):
         assert "Welcome" in w.text(SELLER) and w.store.product(product)["description"] == ""
         await w.say(ANNA, "/start p%d" % product)
         assert w.last(ANNA)["photo"][0]["file_id"] == "PHOTO"
+        card = w.last(ANNA)["message_id"]
+        await w.press(ANNA, "+")
+        assert w.last(ANNA)["message_id"] == card and "$19.00" in str(w.last(ANNA))  # edited in place, does not jump
         await w.press(ANNA, "Back")
         assert "Home" in w.text(ANNA)
         await w.press_data(SELLER, "hide:%d:1" % product)

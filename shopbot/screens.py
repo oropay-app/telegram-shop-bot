@@ -4,7 +4,7 @@ from collections.abc import Sequence
 from typing import Any
 
 from aiogram.exceptions import TelegramBadRequest
-from aiogram.types import CallbackQuery, InlineKeyboardMarkup, Message
+from aiogram.types import CallbackQuery, InlineKeyboardMarkup, InputMediaPhoto, Message
 from aiogram.utils.callback_answer import CallbackAnswer
 
 from .i18n import t
@@ -21,8 +21,10 @@ async def show(
         send = event.answer_photo(photo, caption=text, reply_markup=markup) if photo else event.answer(text, reply_markup=markup)
         return await send
     message = event.message
-    if isinstance(message, Message) and message.text and not photo:
+    if isinstance(message, Message) and (message.photo if photo else message.text):
         try:
+            if photo:
+                return await message.edit_media(InputMediaPhoto(media=photo, caption=text), reply_markup=markup)
             return await message.edit_text(text, reply_markup=markup)
         except TelegramBadRequest as e:
             if "not modified" in e.message:

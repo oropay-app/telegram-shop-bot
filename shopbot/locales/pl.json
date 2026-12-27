@@ -144,7 +144,8 @@
   "ask_refund": "Zwrócić kupującemu {price} i zamknąć zamówienie nr {id}?",
   "btn_yes_refund": "↩️ Tak, zwróć",
   "btn_refunded": "Pieniądze są już zwrócone ręcznie",
-  "refund_failed": "OroPay nie wykonał zwrotu:\n{error}\n\nJeśli zwroty są wyłączone, włącz je w OroPay: Sklep → Twój sklep → Wypłaty.",
+  "refund_failed": "OroPay nie wykonał zwrotu:\n{error}",
+  "refund_off": "Zwroty są wyłączone w tym sklepie. Włącz je w OroPay: Sklep → Twój sklep → Wypłaty (potrzebny będzie PIN), a potem naciśnij przycisk jeszcze raz.",
   "refunded": "↩️ Zamówienie nr {id} jest zamknięte, a pieniądze zwrócone.\n{title}",
   "refund_outside": "Kupujący zapłacił z zewnętrznego portfela, więc OroPay nie może sam zwrócić pieniędzy. Poproś go o adres, wyślij pieniądze i naciśnij przycisk poniżej."
 }

@@ -74,7 +74,7 @@ More about it: [Telegram Stars or crypto for a bot](https://oropay.app/guides/te
 
 **What about Stars that Telegram takes back?** Within the 21 days you do not get paid for those. So an item bought by a brand-new Telegram account waits for your approval. Turn it off with `HOLD_RISKY_STARS=0`.
 
-**How do refunds work?** Turn them on first in OroPay: Shop → your shop → Payouts. Then press **↩️ Refund the buyer** in the order. Stars go back as Stars, crypto goes to the buyer's OroPay balance. If they paid from an outside wallet, send the money yourself and mark the order as refunded.
+**How do refunds work?** Turn them on first in OroPay: Shop → your shop → Payouts (it asks for your PIN). Then press **↩️ Refund the buyer** in the order. Stars go back as Stars, crypto goes to the buyer's OroPay balance. If they paid from an outside wallet, send the money yourself and mark the order as refunded.
 
 **Where is my data?** In `shop.db` next to the bot. It contains buyers' names and delivery addresses: keep the file private and back it up.
 
